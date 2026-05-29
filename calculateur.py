@@ -3,3 +3,5 @@ def calculer_ttc(prix_ht: float) -> float:
 
 prix_ttc = calculer_tcc(100)
 print(f"Prix TTC: {prix_ttc}")
+
+print("Fin de Programme")
